@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/st-george-geo-readiness-checklist-the-18-citation-surfaces-and-12-schema-types-a/sitemap.xml
